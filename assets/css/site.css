@@ -1,9 +1,12 @@
+@font-face{font-family:'Thmanyah Sans';src:url(/aboeldahab-plus/assets/fonts/thmanyah-Light.woff2) format('woff2');font-weight:300;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+0020-007F,U+00A0-00FF}
+@font-face{font-family:'Thmanyah Sans';src:url(/aboeldahab-plus/assets/fonts/thmanyah-Regular.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+0020-007F,U+00A0-00FF}
+@font-face{font-family:'Thmanyah Sans';src:url(/aboeldahab-plus/assets/fonts/thmanyah-Medium.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+0020-007F,U+00A0-00FF}
 :root{
 --primary:#7257ff;--primary-hover:#5d40f5;--primary-light:#f3f0ff;--primary-ink:#6349ef;
 --lemon:#ebe5ff;--warm:#f4f3f9;--grey:#f7f7f9;--grey-mid:#bfbfbf;--ink:#111;--ink-2:#3d3f52;
 --copy:#5b5b6b;--line:rgba(114,87,255,.12);--line-soft:rgba(0,0,0,.06);
 --container:86rem;--page-pad:clamp(1.25rem,3vw,2rem);--section:clamp(5rem,10vw,8rem);
---display:'Alexandria','IBM Plex Sans Arabic',sans-serif;--body:'IBM Plex Sans Arabic',Arial,sans-serif;
+--display:'Thmanyah Sans','IBM Plex Sans Arabic',sans-serif;--body:'IBM Plex Sans Arabic',Arial,sans-serif;
 --r-card:20px;--r-md:12px;--r-pill:999px;
 --ease:cubic-bezier(.34,1.56,.64,1);--ease-out:cubic-bezier(.22,1,.36,1);
 }
