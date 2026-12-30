@@ -14,10 +14,10 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
-h1,h2,h3,h4{font-family:var(--display);margin:0;font-weight:700;letter-spacing:0;line-height:1.18}
-h1{font-size:clamp(2.25rem,4.6vw,3.6rem);font-weight:900;line-height:1.22}
-h2{font-size:clamp(1.9rem,3.2vw,2.9rem);line-height:1.2}
-h3{font-size:clamp(1.25rem,1.6vw,1.6rem)}
+h1,h2,h3,h4{font-family:var(--display);margin:0;font-weight:700;letter-spacing:0;line-height:1.42;padding-block:0.02em}
+h1{font-size:clamp(2.25rem,4.6vw,3.6rem);font-weight:900;line-height:1.3}
+h2{font-size:clamp(1.9rem,3.2vw,2.9rem);line-height:1.45;margin-bottom:.9rem}
+h3{font-size:clamp(1.25rem,1.6vw,1.6rem);line-height:1.45}
 p{margin:0}ul{margin:0;padding:0;list-style:none}
 button{font-family:inherit}
 ::selection{background:var(--lemon);color:#2a1b6b}
@@ -35,9 +35,11 @@ button{font-family:inherit}
 /* section head: title right, lead left */
 .sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:2rem;margin-bottom:3rem}
 .sh-main{text-align:right;max-width:58%}
-.sh-main h2{max-width:22ch}
+.sh-main h2{max-width:22ch;line-height:1.5;margin-bottom:0}
 .sh-side{display:flex;flex-direction:column;gap:.8rem;align-items:flex-start;text-align:right;max-width:24rem;padding-bottom:.3rem}
 .sh-side .lead{max-width:24rem;font-size:1rem}
+.sh-main h2{margin-bottom:0}
+.sh-main h2+p{margin-top:.9rem}
 .sec-head>div:not(.sh-main):not(.sh-side){text-align:right;max-width:58%}
 .sec-head>div:not(.sh-main):not(.sh-side) .lead{margin-top:.9rem;max-width:26rem;font-size:1rem}
 .sec-head>a.link{margin-inline-start:auto}
