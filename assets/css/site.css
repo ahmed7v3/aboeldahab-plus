@@ -30,11 +30,11 @@ button{font-family:inherit}
 .eyebrow{display:inline-flex;align-items:center;gap:.4rem;background:var(--primary-light);color:var(--primary);font-size:.82rem;font-weight:600;padding:.45rem .9rem;border-radius:var(--r-pill);border:1px solid rgba(114,87,255,.12)}
 .lead{color:var(--copy);font-size:1.125rem;line-height:1.6;max-width:34rem}
 /* section head: title right, lead left */
-.sec-head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:2rem;align-items:end;margin-bottom:3rem}
-.sec-head>div{order:1;text-align:right}
+.sec-head{position:relative;display:block;margin-bottom:3rem;padding-bottom:.2rem}
+.sec-head>div{text-align:right;max-width:66%}
 .sec-head>div .eyebrow{margin-bottom:1rem}
-.sec-head .lead{order:2;max-width:24rem;padding-bottom:.5rem}
-.sec-head>a{order:3;grid-column:2;justify-self:start}
+.sec-head .lead{position:absolute;inset-inline-start:0;bottom:.2rem;max-width:23rem;text-align:right;font-size:1rem}
+.sec-head>a{position:absolute;inset-inline-start:0;top:.2rem}
 .sec-head.center{display:block;text-align:center}.sec-head.center .lead{margin-inline:auto}
 .grad{background:linear-gradient(92deg,#7257ff 0%,#a855f7 55%,#ec4899 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 /* buttons */
@@ -116,7 +116,7 @@ button{font-family:inherit}
 /* cards */
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:1.75rem;transition:transform .35s var(--ease-out),box-shadow .35s,border-color .35s;position:relative;overflow:hidden}
 .card:hover{transform:translateY(-3px);box-shadow:0 20px 50px -30px rgba(40,20,100,.3);border-color:rgba(114,87,255,.25)}
-.card .ico{width:2.75rem;height:2.75rem;border-radius:.85rem;display:grid;place-items:center;background:var(--primary-light);color:var(--primary);margin-bottom:1rem}
+.card .ico{width:2.75rem;height:2.75rem;border-radius:.85rem;display:grid;place-items:center;background:var(--primary-light);color:var(--primary);margin:0 0 1rem auto}
 .card h3{margin-bottom:.4rem}
 .card p{color:var(--copy);font-size:.95rem}
 /* feature card with mock */
@@ -240,8 +240,9 @@ button{font-family:inherit}
 .tbl th{background:#f8f7fc;font-size:.8rem;color:#6c6c80;font-weight:600}
 @media(max-width:1024px){
 .g4,.g3{grid-template-columns:repeat(2,1fr)}
-.sec-head{grid-template-columns:1fr;gap:1rem}
-.sec-head .lead{max-width:none}
+.sec-head>div{max-width:none}
+.sec-head .lead{position:static;max-width:none;margin-top:.8rem}
+.sec-head>a{position:static;display:inline-flex;margin-top:.6rem}
 .nav{display:none}.burger{display:flex}.hide-sm{display:none}
 .ftr-grid{grid-template-columns:1fr 1fr}
 .prod{grid-template-columns:1fr}
