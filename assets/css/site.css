@@ -30,13 +30,13 @@ button{font-family:inherit}
 .eyebrow{display:inline-flex;align-items:center;gap:.4rem;background:var(--primary-light);color:var(--primary);font-size:.82rem;font-weight:600;padding:.45rem .9rem;border-radius:var(--r-pill);border:1px solid rgba(114,87,255,.12)}
 .lead{color:var(--copy);font-size:1.125rem;line-height:1.6;max-width:34rem}
 /* section head: title right, lead left */
-.sec-head{position:relative;display:block;margin-bottom:3rem;padding-bottom:5.5rem}
-.sec-head>div{text-align:right;max-width:74%}
-.sec-head h2{max-width:22ch;margin-inline-start:auto}
-.sec-head>div .eyebrow{margin-bottom:1rem}
-.sec-head .lead{position:absolute;inset-inline-start:0;bottom:.6rem;max-width:23rem;text-align:right;font-size:1rem}
-.sec-head>a{position:absolute;inset-inline-start:0;top:.2rem}
-.sec-head.center{display:block;text-align:center}.sec-head.center .lead{margin-inline:auto}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:3rem;align-items:end;margin-bottom:3rem}
+.sh-main{text-align:right}
+.sh-main .eyebrow{margin-bottom:1rem}
+.sh-main h2{max-width:24ch;margin-inline-start:auto}
+.sh-side{display:flex;flex-direction:column;gap:.9rem;align-items:flex-start;text-align:right;padding-bottom:.3rem}
+.sh-side .lead{max-width:26rem;font-size:1rem;text-align:right}
+.sec-head.center{display:block;text-align:center}.sec-head.center .sh-main h2{margin-inline:auto}.sec-head.center .sh-side{align-items:center;margin-top:1rem}
 .grad{background:linear-gradient(92deg,#7257ff 0%,#a855f7 55%,#ec4899 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;height:3rem;padding:0 1.35rem;border-radius:var(--r-pill);font-family:var(--body);font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
@@ -251,6 +251,15 @@ button{font-family:inherit}
 }
 @media(max-width:640px){
 body{font-size:17px}
+.hdr-in{gap:.5rem;min-height:4rem;padding:.55rem var(--page-pad)}
+.logo{font-size:1.1rem;white-space:nowrap;gap:.4rem}
+.logo .mark{width:1.9rem;height:1.9rem;border-radius:.5rem}
+.hdr-act .pill-link{display:none}
+.hdr-act .btn{padding:0 .9rem;height:2.4rem;font-size:.82rem}
+.burger{width:2.4rem;height:2.4rem}
+.sec-head{grid-template-columns:1fr;gap:1rem}
+.sh-main h2{max-width:none;margin-inline-start:0}
+.sh-side{padding-bottom:0}
 .section{padding:4rem 0}
 .g2,.g3,.g4{grid-template-columns:1fr}
 .ftr-grid{grid-template-columns:1fr}
